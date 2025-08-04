@@ -1,0 +1,5 @@
+replicaCount: 2
+
+image:
+  repository: yourdockerhubuser/k8s-demo
+  tag: latest
